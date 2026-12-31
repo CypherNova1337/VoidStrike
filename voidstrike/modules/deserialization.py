@@ -3,10 +3,10 @@
 Fully verifying deserialization RCE usually requires language- and
 library-specific gadget chains. VoidStrike takes a safe, high-signal approach:
 
-* **format fingerprinting** — recognise serialized blobs already flowing
+* **format fingerprinting** - recognise serialized blobs already flowing
   through a parameter (Java ``\\xac\\xed`` / ``rO0``, PHP ``O:``/``a:``,
   Python pickle opcodes, .NET ``AAEAAAD``), which is itself reportable.
-* **OOB confirmation** — for Python ``pickle`` it emits a callback-only gadget
+* **OOB confirmation** - for Python ``pickle`` it emits a callback-only gadget
   (triggers a DNS/HTTP lookup to tester-controlled infra, nothing else). For
   Java it can shell out to a local ``ysoserial`` (path via ``VOIDSTRIKE_YSOSERIAL``)
   to build a benign ``URLDNS`` gadget. Neither payload runs a destructive command.
@@ -73,7 +73,7 @@ class Deserialization(Module):
             if any(blob.startswith(sig) or sig in blob[:8] for blob in candidates):
                 self.log.info(
                     f"[deserialization] {label} blob observed at {point.describe()} "
-                    "— endpoint accepts serialized input"
+                    " - endpoint accepts serialized input"
                 )
 
     async def _confirm_python_pickle(self, point) -> bool:

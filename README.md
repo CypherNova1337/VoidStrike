@@ -1,11 +1,11 @@
 # VoidStrike
 
-Tests whether a web application can be made to run your code — and proves it when it can.
+Tests whether a web application can be made to run your code - and proves it when it can.
 
 ![license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
 ![python](https://img.shields.io/badge/python-3.8%2B-3776AB?style=flat-square)
 
-## What it does
+## The short version
 
 Remote code execution is the finding that ends the conversation. If input
 reaches a shell, a template engine, a deserialiser or a file upload without the
@@ -26,19 +26,19 @@ Confirmed findings are saved with the request that produced them, and `shell`
 reopens a command channel from a saved finding so you can demonstrate impact
 without reconstructing the attack by hand.
 
-## Why you'd use it
+## What's different
 
-- **Six RCE classes in one run** — command injection, SSTI, code injection,
+- **Six RCE classes in one run** - command injection, SSTI, code injection,
   expression language and JNDI, insecure deserialisation, unrestricted upload.
-- **Decides per request**, escalating and adapting rather than replaying a fixed
+- Decides per request, escalating and adapting rather than replaying a fixed
   list.
-- **Confirms execution before reporting it.** A marker in the response isn't
-  enough — reflected input looks identical. Every output-oracle hit is re-tested
+- **Confirms execution before reporting it.** A marker in the response isnt
+  enough - reflected input looks identical. Every output-oracle hit is re-tested
   with an arithmetic probe whose product can only appear if the server actually
-  executed it, so reflected payloads and error pages don't become false
+  executed it, so reflected payloads and error pages dont become false
   "successes".
-- **Out-of-band confirmation** for the cases that produce no visible output.
-- **Reports with the reproducing request**, not just a claim.
+- Out-of-band confirmation for the cases that produce no visible output.
+- Reports with the reproducing request, not just a claim.
 
 ## Install
 
@@ -120,28 +120,28 @@ voidstrike brain
 
 | Flag | Default | What it does |
 |---|---|---|
-| `urls` / `-u` | — | Target URL(s) |
-| `-t` | — | YAML/JSON file describing targets |
+| `urls` / `-u` | | Target URL(s) |
+| `-t` | | YAML/JSON file describing targets |
 | `-m` | `GET` | HTTP method |
 | `-M` | all | Comma-separated module ids |
-| `--headers` | — | Extra header (repeatable) |
+| `--headers` | | Extra header (repeatable) |
 | `--test-headers` | off | Treat common headers as injection points |
-| `--rps` | — | Max requests per second |
-| `--concurrency` | — | Max concurrent requests |
-| `--timeout` | — | Per-request timeout |
-| `--proxy` | — | Proxy URL, e.g. Burp |
+| `--rps` | | Max requests per second |
+| `--concurrency` | | Max concurrent requests |
+| `--timeout` | | Per-request timeout |
+| `--proxy` | | Proxy URL, e.g. Burp |
 | `--insecure` | off | Disable TLS verification |
-| `--oob-domain` | — | OAST collaborator domain |
-| `--oob-listener` | — | Start a local HTTP callback listener on this port |
+| `--oob-domain` | | OAST collaborator domain |
+| `--oob-listener` | | Start a local HTTP callback listener on this port |
 | `--no-ai` | off | Disable AI assistance |
-| `-o` | — | Report output directory |
+| `-o` | | Report output directory |
 
-## Good to know
+## Caveats
 
 - **Confirming RCE means running a command on someone's server.** Even a harmless
   one is execution. Be sure the target is authorised before you start, and keep
   what you run to the minimum that proves it.
-- **Without `--oob-domain` you will miss the blind cases**, which are a large
+- Without `--oob-domain` you will miss the blind cases, which are a large
   share of real-world RCE.
 - **Deserialisation and upload tests leave artefacts.** Files get written.
   Clean up, and tell the client what you left behind.
@@ -157,4 +157,4 @@ is a serious criminal offence in essentially every jurisdiction. See
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT - see [LICENSE](LICENSE).

@@ -3,8 +3,8 @@
 When a target declares an ``upload_field`` (and optionally ``upload_url_bases``
 where uploads become web-accessible), this module attempts to upload a
 **benign marker shell** in several server languages, then requests it back and
-checks for the success marker. The uploaded file only echoes a random token —
-it does not expose an interactive shell to the world — and every candidate is
+checks for the success marker. The uploaded file only echoes a random token - 
+it does not expose an interactive shell to the world - and every candidate is
 tracked so the tester can clean them up afterwards (see the run report).
 
 If the target does not declare an upload field this module is a no-op.

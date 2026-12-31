@@ -1,10 +1,10 @@
-"""VoidStrike's built-in offensive knowledge base — the brain's long-term memory.
+"""VoidStrike's built-in offensive knowledge base - the brain's long-term memory.
 
 This is a curated corpus of remote-code-execution *manoeuvres* across every
 class VoidStrike understands: injection payloads, per-engine/per-language
 variants, blind (time/OOB) techniques, and a library of evasion transforms. The
 :class:`~voidstrike.ai.brain.Brain` reasons over this corpus on every request,
-so VoidStrike is expert out of the box — a configured LLM augments this
+so VoidStrike is expert out of the box - a configured LLM augments this
 knowledge, it does not replace it.
 
 Payload templates use ``str.format`` placeholders:
@@ -364,7 +364,7 @@ def _slash_between(p: str) -> str:
 
 
 def _b64_wrap(p: str) -> str:
-    # Wrap the echoed command in a base64 decode|sh — same effect, different bytes.
+    # Wrap the echoed command in a base64 decode|sh - same effect, different bytes.
     b = base64.b64encode(p.encode()).decode()
     return f"echo {b}|base64 -d|sh"
 

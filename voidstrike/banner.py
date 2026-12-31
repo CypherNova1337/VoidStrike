@@ -39,7 +39,7 @@ def render_banner(use_color: bool = True) -> str:
     lines.append(color(_ART, MAGENTA, use_color))
     lines.append(
         color(f"  VoidStrike v{__version__}", BOLD + CYAN, use_color)
-        + color("  —  AI-assisted RCE testing framework", DIM, use_color)
+        + color(" - AI-assisted RCE testing framework", DIM, use_color)
     )
     lines.append(color("  A VoidSec-Hub project", DIM, use_color))
     lines.append("")

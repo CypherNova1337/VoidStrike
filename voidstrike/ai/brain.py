@@ -1,4 +1,4 @@
-"""The Brain — VoidStrike's central offensive intelligence.
+"""The Brain - VoidStrike's central offensive intelligence.
 
 The Brain is not an optional add-on; it drives every engagement. It reasons over
 the built-in knowledge base (:mod:`voidstrike.ai.knowledge`) to *plan* which
@@ -117,10 +117,10 @@ class Brain:
         if marker and marker in snippet:
             # Reflection, not execution: the app echoed our input back verbatim.
             # The marker only proves RCE if it appears WITHOUT the payload
-            # syntax that carried it — otherwise it is a reflected string.
+            # syntax that carried it - otherwise it is a reflected string.
             if _looks_reflected(payload, snippet, marker):
                 return Verdict("reflected", 0.8,
-                               "payload reflected verbatim — not execution",
+                               "payload reflected verbatim - not execution",
                                evidence=marker)
             # A genuine-looking hit, but still only a CANDIDATE: the module must
             # confirm it with a transformation probe before it becomes a finding.
@@ -168,7 +168,7 @@ class Brain:
         if findings:
             return ("Establish a command channel on the confirmed injection "
                     "(`voidstrike shell`), then enumerate privileges and pivot "
-                    "targets — all within your authorized scope.")
+                    "targets - all within your authorized scope.")
         return ("No RCE confirmed yet. Widen the input surface: test POST bodies, "
                 "JSON fields and headers (--test-headers), and enable OOB "
                 "(--oob-domain) to catch blind execution.")

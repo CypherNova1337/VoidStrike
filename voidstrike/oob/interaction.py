@@ -1,16 +1,16 @@
 """Out-of-band interaction manager (OAST).
 
-Blind RCE — where command output is never reflected back in the HTTP
-response — is confirmed by making the target reach out to infrastructure the
+Blind RCE - where command output is never reflected back in the HTTP
+response - is confirmed by making the target reach out to infrastructure the
 tester controls. This module mints unique correlation tokens, embeds them in
 DNS/HTTP callbacks, and reconciles received interactions back to the payload
 that triggered them.
 
 Two collection strategies are supported:
 
-* **Listener**  — a local async HTTP server catches callbacks when you control
+* **Listener** - a local async HTTP server catches callbacks when you control
   the network path to the target (e.g. an internal engagement).
-* **Collaborator** — a hosted OAST domain (Interactsh-style) is polled via an
+* **Collaborator** - a hosted OAST domain (Interactsh-style) is polled via an
   operator-supplied ``poll_url``.
 
 Both are optional; if neither is configured the manager degrades gracefully
@@ -59,7 +59,7 @@ class OOBManager:
         """Return a hostname the target should resolve/contact for ``token``."""
         if self.config.collaborator_domain:
             return f"{token}.{self.config.collaborator_domain}"
-        return token  # bare token — only useful with a local listener + DNS
+        return token  # bare token - only useful with a local listener + DNS
 
     async def start(self) -> None:
         if self.config.listener_port:

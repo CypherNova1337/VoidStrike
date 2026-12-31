@@ -2,10 +2,10 @@
 
 Detection is two-staged:
 
-1. **arithmetic probe** — inject a template expression multiplying two random
+1. **arithmetic probe** - inject a template expression multiplying two random
    numbers in several engine syntaxes; if the *product* appears in the
    response, the input reaches a template evaluator.
-2. **execution probe** — for a confirmed evaluator, attempt engine-specific
+2. **execution probe** - for a confirmed evaluator, attempt engine-specific
    expressions that echo the success marker (proving code, not just template,
    execution). Payloads are read-only PoCs.
 """

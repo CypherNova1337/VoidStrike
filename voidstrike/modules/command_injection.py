@@ -2,7 +2,7 @@
 
 The module is thin: it asks the Brain to plan manoeuvres from the built-in
 corpus (Unix/Windows separators, quote breakouts, IFS/evasion, time-based and
-OOB variants) and drives the three oracles. All proofs are non-destructive —
+OOB variants) and drives the three oracles. All proofs are non-destructive - 
 echo a random marker, sleep briefly, or trigger an out-of-band lookup.
 """
 

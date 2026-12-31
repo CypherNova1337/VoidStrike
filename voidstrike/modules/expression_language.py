@@ -2,9 +2,9 @@
 
 Covers three high-impact families:
 
-* **OGNL** (Apache Struts) — ``%{...}`` expressions that can reach ``Runtime``.
-* **SpEL** (Spring) — ``#{T(...)...}`` type expressions.
-* **JNDI / Log4Shell** — ``${jndi:ldap://...}`` lookups (CVE-2021-44228 class),
+* **OGNL** (Apache Struts) - ``%{...}`` expressions that can reach ``Runtime``.
+* **SpEL** (Spring) - ``#{T(...)...}`` type expressions.
+* **JNDI / Log4Shell** - ``${jndi:ldap://...}`` lookups (CVE-2021-44228 class),
   confirmed strictly out-of-band.
 
 JNDI checks require a configured OOB collaborator; the payload only triggers a

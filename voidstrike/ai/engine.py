@@ -3,10 +3,10 @@
 VoidStrike does not hard-code any single AI vendor. Point ``AIConfig`` at any
 HTTP endpoint that speaks one of the supported wire formats:
 
-* ``openai_compatible`` — ``POST {base_url}/chat/completions`` with a
+* ``openai_compatible`` - ``POST {base_url}/chat/completions`` with a
   ``messages`` array (works with many local and hosted gateways).
-* ``messages`` — a generic messages endpoint returning ``{"content": "..."}``.
-* ``generic`` — best-effort auto-detection of the two above.
+* ``messages`` - a generic messages endpoint returning ``{"content": "..."}``.
+* ``generic`` - best-effort auto-detection of the two above.
 
 Credentials are read from the environment variable named by
 ``AIConfig.api_key_env`` and are never persisted by VoidStrike.
