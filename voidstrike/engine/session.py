@@ -2,7 +2,7 @@
 
 A :class:`Session` bundles the configured HTTP client, scope guard, OOB
 manager, the offensive :class:`~voidstrike.ai.brain.Brain` and accumulated
-findings, and exposes :meth:`probe` — the single primitive every detection
+findings, and exposes :meth:`probe` - the single primitive every detection
 module uses to send one payload at one injection point and get back a normalized
 result (response + verdict + timing).
 """
@@ -62,7 +62,7 @@ class Session:
         return f"{point.target.url}|{point.describe()}"
 
     async def baseline_body(self, point: InjectionPoint) -> str:
-        """The response body for a benign value, cached — used to rule out
+        """The response body for a benign value, cached - used to rule out
         numbers/tokens that appear in the page regardless of any injection."""
         key = self._body_key(point)
         if key not in self._baseline_bodies:

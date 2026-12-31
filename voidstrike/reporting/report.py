@@ -85,7 +85,7 @@ class Report:
             lines += ["## Findings", ""]
             for i, f in enumerate(self.findings, 1):
                 lines += [
-                    f"### {i}. {f.vuln_class} — {f.severity.value.upper()} "
+                    f"### {i}. {f.vuln_class} - {f.severity.value.upper()} "
                     f"({f.confidence.value})",
                     "",
                     f"- **ID:** `{f.finding_id}`",

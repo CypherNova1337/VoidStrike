@@ -4,10 +4,10 @@ Two endpoints model the two cases that matter for accuracy:
 
 * ``/ping?host=`` is genuinely *vulnerable*: it emulates a shell, so ``echo`` and
   arithmetic (``$((a*b))``, ``expr a \\* b``, ``set /a``) actually evaluate. A
-  real injection produces computed output — the confirmation step should pass.
+  real injection produces computed output - the confirmation step should pass.
 * ``/search?q=`` merely *reflects* its input verbatim without executing anything
   (like a search box or error page). A marker shows up in the response, but no
-  command runs — the confirmation step should REJECT it as a false positive.
+  command runs - the confirmation step should REJECT it as a false positive.
 
 Nothing here runs a real shell.
 """

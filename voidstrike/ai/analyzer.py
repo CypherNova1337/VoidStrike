@@ -9,7 +9,7 @@ from __future__ import annotations
 
 from .brain import Brain, Verdict
 
-# Historical name — the Brain now owns analysis, planning and adaptation.
+# Historical name - the Brain now owns analysis, planning and adaptation.
 Analyzer = Brain
 
 __all__ = ["Analyzer", "Brain", "Verdict"]

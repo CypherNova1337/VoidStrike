@@ -1,4 +1,4 @@
-# VoidStrike targets file (optional — you can also just pass --url).
+# VoidStrike targets file (optional - you can also just pass --url).
 # Each target is a request template. Any query/body/json value you want treated
 # as an injection point is listed under params / body_params / json_body.
 
@@ -16,7 +16,7 @@ targets:
       template: "hello"
       name: "world"
 
-  # 3) JSON body — values equal to "*" are injection points.
+  # 3) JSON body, values equal to "*" are injection points.
   - url: "https://app.example.com/api/exec"
     method: "POST"
     json_body:
@@ -30,7 +30,7 @@ targets:
       - "User-Agent"
       - "X-Forwarded-For"
 
-  # 5) File-upload endpoint — declare the field and where files land.
+  # 5) File-upload endpoint, declare the field and where files land.
   - url: "https://app.example.com/upload"
     method: "POST"
     upload_field: "file"

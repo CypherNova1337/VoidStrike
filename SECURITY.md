@@ -6,14 +6,14 @@ VoidStrike is a remote-code-execution testing framework for security
 professionals. It sends real attack payloads, so use it only against systems you
 own or are authorized to test.
 
-## Good to know
+## Things to know
 
-- **Non-destructive proofs.** Detection uses benign proofs of concept — echoing a
+- Non-destructive proofs. Detection uses benign proofs of concept: echoing a
   random marker, a short `sleep` for timing, or an out-of-band callback. Modules
   do not run destructive commands, and payload volume is capped per module.
-- **Single-target focus.** VoidStrike tests the specific URLs you give it. It does
+- Single-target focus. VoidStrike tests the specific URLs you give it. It does
   not do mass/internet-wide scanning or self-propagation.
-- **Cleanup reminders.** Any artifact left on a target (e.g. a benign file-upload
+- Cleanup reminders. Any artifact left on a target (e.g. a benign file-upload
   test file) is flagged in the run log and report so you can remove it.
 
 ## Reporting a vulnerability in VoidStrike itself

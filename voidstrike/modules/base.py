@@ -17,8 +17,8 @@ class Module:
     """A detection module for one RCE vulnerability class.
 
     Subclasses implement :meth:`run`, iterating a target's injection points and
-    calling :meth:`session.probe` with candidate payloads. Shared plumbing —
-    AI-assisted payload expansion, filter adaptation, and finding construction —
+    calling :meth:`session.probe` with candidate payloads. Shared plumbing - 
+    AI-assisted payload expansion, filter adaptation, and finding construction - 
     lives here so each module stays focused on its payload logic.
     """
 
@@ -124,7 +124,7 @@ class Module:
         probes = self.confirmation_probes()
         if not probes:
             # No transformation available for this class: fall back to a strict
-            # reflection guard — marker present, payload not echoed, and the
+            # reflection guard - marker present, payload not echoed, and the
             # marker is not simply part of the normal page.
             baseline = await self.s.baseline_body(point)
             if candidate.marker and candidate.marker in baseline:

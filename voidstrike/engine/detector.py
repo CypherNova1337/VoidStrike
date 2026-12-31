@@ -48,7 +48,7 @@ class Detector:
             + ", ".join(m.name for m in module_classes)
         )
         self.log.info(
-            f"Brain online [{brain.mode}] — {techniques_total} manoeuvres across "
+            f"Brain online [{brain.mode}] - {techniques_total} manoeuvres across "
             f"{len(corpus)} RCE classes; LLM {ai_engine.status}"
         )
 

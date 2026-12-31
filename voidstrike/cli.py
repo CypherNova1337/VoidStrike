@@ -1,6 +1,6 @@
 """VoidStrike command-line interface.
 
-Usage is URL-first — point it at a target and go:
+Usage is URL-first - point it at a target and go:
 
     voidstrike "https://target.example/ping?host=127.0.0.1"
 """
@@ -24,7 +24,7 @@ _COMMANDS = {"scan", "modules", "shell", "brain"}
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(
         prog="voidstrike",
-        description="VoidStrike — AI-assisted RCE testing framework. "
+        description="VoidStrike - AI-assisted RCE testing framework. "
                     "Only use this on authorized targets; unauthorized testing "
                     "is illegal.",
     )
@@ -155,7 +155,7 @@ def cmd_brain(args) -> int:
                 print(f"      {p}")
         return 0
     for cls, tcount, pcount in corpus:
-        print(c(f"  {cls}", GREEN) + f"  — {tcount} techniques, {pcount} payloads")
+        print(c(f"  {cls}", GREEN) + f" - {tcount} techniques, {pcount} payloads")
         for t in [x for x in kb.TECHNIQUES if x.vuln_class == cls]:
             print(f"      [{t.oracle:<6}] {t.name}")
     print()

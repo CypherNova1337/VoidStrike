@@ -27,7 +27,7 @@ class InteractiveShell:
     async def start(self) -> None:
         ok = await self.channel.check()
         if not ok:
-            print(self._c("[!] Channel self-check failed — the target did not return "
+            print(self._c("[!] Channel self-check failed - the target did not return "
                           "delimited output. Aborting.", RED))
             return
         f = self.channel.finding

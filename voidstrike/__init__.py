@@ -1,4 +1,4 @@
-"""VoidStrike — an AI-assisted Remote Code Execution testing framework.
+"""VoidStrike - an AI-assisted Remote Code Execution testing framework.
 
 VoidStrike is built for authorized security assessments only. It is designed
 to help penetration testers and red teams discover, verify, and document
@@ -13,6 +13,6 @@ __title__ = "VoidStrike"
 __project__ = "VoidSec-Hub / VoidStrike"
 __version__ = "1.0.0"
 __author__ = "VoidSec-Hub"
-__license__ = "MIT (authorized-use restricted — see LICENSE)"
+__license__ = "MIT (authorized-use restricted - see LICENSE)"
 
 __all__ = ["__version__", "__title__", "__author__"]
